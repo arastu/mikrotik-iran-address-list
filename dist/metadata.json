@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-15T09:17:17.717730727Z",
+  "generated_at": "2026-11-22T09:42:41.849861812Z",
   "list_name": "iran-ips",
   "source_count": 11,
-  "prefix_count": 2776,
-  "ipv4_count": 2112,
-  "ipv6_count": 664,
+  "prefix_count": 2777,
+  "ipv4_count": 2114,
+  "ipv6_count": 663,
   "sources": [
     {
       "name": "Chocolate4U geoip.dat",
       "url": "https://github.com/Chocolate4U/Iran-v2ray-rules/releases/latest/download/geoip.dat",
-      "prefix_count": 2805
+      "prefix_count": 2811
     },
     {
       "name": "IPDeny aggregated IR",
@@ -34,7 +34,7 @@
     {
       "name": "Loyalsoldier geoip.dat",
       "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/geoip.dat",
-      "prefix_count": 2769
+      "prefix_count": 2776
     },
     {
       "name": "MrT3acher MikroTik address list gist",
@@ -44,7 +44,7 @@
     {
       "name": "RIPEstat country resource list IR",
       "url": "https://stat.ripe.net/data/country-resource-list/data.json?resource=IR\u0026v4_format=prefix",
-      "prefix_count": 2551
+      "prefix_count": 2554
     },
     {
       "name": "Ramtiiin iran-ip",
@@ -54,7 +54,7 @@
     {
       "name": "plitw ros-country-ips v4 (RIPE delegated)",
       "url": "https://plitw.github.io/ros-country-ips/routeros_lists/ir_ipv4.rsc",
-      "prefix_count": 1969
+      "prefix_count": 1972
     },
     {
       "name": "plitw ros-country-ips v6 (RIPE delegated)",
